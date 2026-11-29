@@ -1,6 +1,6 @@
 /* Gym — service worker
    Bump CACHE when index.html changes. */
-const CACHE = 'gym-v1';
+const CACHE = 'gym-v2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
