@@ -1,7 +1,7 @@
 /* Gym — service worker
    Bump CACHE when index.html changes.
    Pages: cache first (opens instantly), refreshed in the background; the new version shows on the next open. */
-const CACHE = 'gym-v15';
+const CACHE = 'gym-v16';
 const PREFIX = 'gym-';
 const ASSETS = ['./', './index.html', './manifest.webmanifest'];
 
